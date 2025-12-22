@@ -20,4 +20,4 @@ ActiveRecord::Schema[7.1].define(version: 2025_12_22_022354) do
     t.datetime "updated_at", null: false
   end
 
-
+end
