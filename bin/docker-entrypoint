@@ -4,5 +4,7 @@
 if [ "${@: -2:1}" == "./bin/rails" ] && [ "${@: -1:1}" == "server" ]; then
   ./bin/rails db:prepare
 fi
+# ▼▼▼ 이 줄을 추가하세요! (서버 켤 때마다 DB 테이블 확인해라)
+./bin/rails db:prepare
 
 exec "${@}"
