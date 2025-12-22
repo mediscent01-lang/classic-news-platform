@@ -7,6 +7,7 @@ ruby "3.4.7"  # <--- 서버 버전에 맞춰 3.4.7로 변경
 gem "sqlite3", "~> 1.4"
 
 gem "sprockets-rails"
+gem "thruster"
 gem "rails", "~> 7.1.6"
 gem "puma", ">= 5.0"
 gem "importmap-rails"
