@@ -1,0 +1,36 @@
+<div class="max-w-4xl mx-auto px-4 py-8 font-sans">
+  <header class="border-b pb-4 mb-6">
+    <div class="flex justify-between items-end mb-4">
+      <h1 class="text-3xl font-bold text-gray-900">News Classic M</h1>
+    </div>
+    
+    <div class="flex justify-between items-center bg-gray-50 p-3 rounded-lg">
+      <span class="text-sm text-gray-500">Gemini AI가 분석한 오늘의 클래식</span>
+      <%= link_to "AI 뉴스 검색", refresh_news_path, class: "bg-black text-white px-4 py-2 rounded text-sm hover:bg-gray-800 transition cursor-pointer inline-block" %>
+    </div>
+  </header>
+
+  <ul class="divide-y divide-gray-100">
+    <% Article.order(created_at: :desc).each_with_index do |article, index| %>
+      <li class="py-3 flex items-start gap-3 hover:bg-gray-50 p-2 rounded transition group">
+        <span class="text-lg font-light text-orange-400 w-8 text-right"><%= index + 1 %></span>
+        
+        <div class="flex-1">
+          <a href="<%= article.url %>" target="_blank" class="text-lg font-medium text-gray-800 group-hover:text-blue-600 block">
+            <%= article.title %>
+          </a>
+          
+          <p class="text-sm text-gray-500 mt-1"><%= article.summary %></p>
+          
+          <div class="text-xs text-gray-400 mt-2 flex gap-2">
+            <span><%= article.source %></span>
+            <span>•</span>
+            <span><%= article.created_at.strftime("%H:%M") %></span>
+          </div>
+        </div>
+      </li>
+    <% end %>
+  </ul>
+</div>
+
+<script src="https://cdn.tailwindcss.com"></script>
