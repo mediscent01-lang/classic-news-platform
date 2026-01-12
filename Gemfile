@@ -8,7 +8,7 @@ gem "sqlite3", "~> 1.4"
 
 gem "sprockets-rails"
 gem "thruster"
-gem "rails", "~> 7.1.6"
+gem "rails", "~> 8.1.2"
 gem "puma", ">= 5.0"
 gem "importmap-rails"
 gem "turbo-rails"
