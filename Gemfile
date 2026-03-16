@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby "3.4.7"  # <--- 서버 버전에 맞춰 3.4.7로 변경
 
 # sqlite3를 가장 윗부분(전체 공용)에 둡니다
-gem "sqlite3", "~> 1.4"
+gem "sqlite3", "~> 2.9"
 
 gem "sprockets-rails"
 gem "thruster"
